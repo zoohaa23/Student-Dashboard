@@ -35,7 +35,7 @@ const ProfileScreen = () => {
   } = useData();
   // Prefer showing student with id '25' (Maha Maryam) on the profile screen
   const currentStudent =
-    (students || []).find((s) => String(s.id) === "25") ||
+    (students || []).find((s) => String(s.id) === "29") ||
     (students && students.length > 0 ? students[0] : null);
   const [showEditForm, setShowEditForm] = useState(false);
   const [showSearchModal, setShowSearchModal] = useState(false);

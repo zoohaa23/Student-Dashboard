@@ -598,7 +598,7 @@ export const students = [
     dateOfBirth: "2008-05-29",
     bloodGroup: "A-",
     gender: "female",
-    parentName: "Imran Khan",
+    parentName: "Muhmmad Imran",
     parentContact: "+92 300 0000058",
     profileImage: null,
     attendance: {
